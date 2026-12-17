@@ -1,3 +1,6 @@
+<img width="2319" height="1276" alt="dashboard" src="https://github.com/user-attachments/assets/c7ed5531-821d-4a23-9879-6520d60f7c0d" />
+
+
 # 📱 Google Play Store App Analysis
 
 Exploratory analysis of 9,600+ Android apps and their user reviews to understand what drives ratings, pricing, and downloads.
